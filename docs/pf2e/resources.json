@@ -1,0 +1,316 @@
+{
+  "resources": [
+    {
+      "id": "kofusachi__lotxwg_",
+      "name": "Kofusachi",
+      "path": "resources/deity_kofusachi_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "nue__lotxwg_",
+      "name": "Nue",
+      "path": "resources/monster_nue_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "lotxwg",
+      "name": "source_lotxwg",
+      "path": "resources/source_source_lotxwg.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "tsukiyo__lotxwg_",
+      "name": "Tsukiyo",
+      "path": "resources/deity_tsukiyo_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "aso_berang__lotxwg_",
+      "name": "Aso Berang",
+      "path": "resources/monster_aso_berang_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "aoyin__lotxwg_",
+      "name": "Aoyin",
+      "path": "resources/monster_aoyin_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "yaezhing__lotxwg_",
+      "name": "Yaezhing",
+      "path": "resources/deity_yaezhing_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "lao_shu_po__lotxwg_",
+      "name": "Lao Shu Po",
+      "path": "resources/deity_lao_shu_po_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "seed_of_mercy__lotxwg_",
+      "name": "Seed of Mercy",
+      "path": "resources/spell_seed_of_mercy_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "phi_deva__lotxwg_",
+      "name": "Phi Deva",
+      "path": "resources/deity_phi_deva_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "nalinivati__lotxwg_",
+      "name": "Nalinivati",
+      "path": "resources/deity_nalinivati_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "peng__lotxwg_",
+      "name": "Peng",
+      "path": "resources/monster_peng_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "srikalis_sritaming_and_sribaril__lotxwg_",
+      "name": "Srikalis, Sritaming, and Sribaril",
+      "path": "resources/deity_srikalis,_sritaming,_and_sribaril_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "sun_wukong__lotxwg_",
+      "name": "Sun Wukong",
+      "path": "resources/deity_sun_wukong_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "lady_jingxi__lotxwg_",
+      "name": "Lady Jingxi",
+      "path": "resources/deity_lady_jingxi_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "gau_cho_rong__lotxwg_",
+      "name": "Gau Cho Rong",
+      "path": "resources/monster_gau_cho_rong_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "lady_of_the_north_star__lotxwg_",
+      "name": "Lady of the North Star",
+      "path": "resources/deity_lady_of_the_north_star_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "shizuru__lotxwg_",
+      "name": "Shizuru",
+      "path": "resources/deity_shizuru_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "the_caterpillar_carriage__lotxwg_",
+      "name": "The Caterpillar Carriage",
+      "path": "resources/monster_the_caterpillar_carriage_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "daikitsu__lotxwg_",
+      "name": "Daikitsu",
+      "path": "resources/deity_daikitsu_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "joseung_saja__lotxwg_",
+      "name": "Joseung Saja",
+      "path": "resources/monster_joseung_saja_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "irori__lotxwg_",
+      "name": "Irori",
+      "path": "resources/deity_irori_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "jin_li__lotxwg_",
+      "name": "Jin Li",
+      "path": "resources/deity_jin_li_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "ijhyeojin__lotxwg_",
+      "name": "Ijhyeojin",
+      "path": "resources/monster_ijhyeojin_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "animated_kite__lotxwg_",
+      "name": "Animated Kite",
+      "path": "resources/monster_animated_kite_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "hopping_head__lotxwg_",
+      "name": "Hopping Head",
+      "path": "resources/monster_hopping_head_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "kun__lotxwg_",
+      "name": "Kun",
+      "path": "resources/monster_kun_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "bul_gae__lotxwg_",
+      "name": "Bul-Gae",
+      "path": "resources/monster_bul_gae_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "manananggal__lotxwg_",
+      "name": "Manananggal",
+      "path": "resources/monster_manananggal_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "animated_bamboo_figure__lotxwg_",
+      "name": "Animated Bamboo Figure",
+      "path": "resources/monster_animated_bamboo_figure_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "animated_wine_vessel__lotxwg_",
+      "name": "Animated Wine Vessel",
+      "path": "resources/monster_animated_wine_vessel_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "yeongno__lotxwg_",
+      "name": "Yeongno",
+      "path": "resources/monster_yeongno_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "mugura_and_nrithu__lotxwg_",
+      "name": "Mugura and Nrithu",
+      "path": "resources/deity_mugura_and_nrithu_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "jiidon__lotxwg_",
+      "name": "Jiidon",
+      "path": "resources/monster_jiidon_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "shui_gui__lotxwg_",
+      "name": "Shui Gui",
+      "path": "resources/monster_shui_gui_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "five_color_orchid_mantis__lotxwg_",
+      "name": "Five-Color Orchid Mantis",
+      "path": "resources/monster_five_color_orchid_mantis_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "imugi__lotxwg_",
+      "name": "Imugi",
+      "path": "resources/monster_imugi_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "inkdrop__lotxwg_",
+      "name": "Inkdrop",
+      "path": "resources/monster_inkdrop_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "perfection_of_essence__lotxwg_",
+      "name": "Perfection of Essence",
+      "path": "resources/spell_perfection_of_essence_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "qi_zhong__lotxwg_",
+      "name": "Qi Zhong",
+      "path": "resources/deity_qi_zhong_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "giant_orchid_mantis__lotxwg_",
+      "name": "Giant Orchid Mantis",
+      "path": "resources/monster_giant_orchid_mantis_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "hei_feng__lotxwg_",
+      "name": "Hei Feng",
+      "path": "resources/deity_hei_feng_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "general_susumu__lotxwg_",
+      "name": "General Susumu",
+      "path": "resources/deity_general_susumu_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "baekho__lotxwg_",
+      "name": "Baekho",
+      "path": "resources/deity_baekho_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "lady_nanbyo__lotxwg_",
+      "name": "Lady Nanbyo",
+      "path": "resources/deity_lady_nanbyo_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "orchid_mantis_swarm__lotxwg_",
+      "name": "Orchid Mantis Swarm",
+      "path": "resources/monster_orchid_mantis_swarm_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "power_of_the_beasts__lotxwg_",
+      "name": "Power of the Beasts",
+      "path": "resources/spell_power_of_the_beasts_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "the_unseeing_blade_master__lotxwg_",
+      "name": "The Unseeing Blade Master",
+      "path": "resources/spell_the_unseeing_blade_master_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "the_great_flood__lotxwg_",
+      "name": "The Great Flood",
+      "path": "resources/monster_the_great_flood_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "pixiu__lotxwg_",
+      "name": "Pixiu",
+      "path": "resources/monster_pixiu_lotxwg.rpg",
+      "updated_at": "2026-04-15T14:13:07.361623"
+    },
+    {
+      "id": "yamatsumi__lotxwg_",
+      "name": "Yamatsumi",
+      "path": "resources/deity_yamatsumi_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    },
+    {
+      "id": "fumeiyoshi__lotxwg_",
+      "name": "Fumeiyoshi",
+      "path": "resources/deity_fumeiyoshi_lotxwg.rpg",
+      "updated_at": "2026-04-20T18:20:08.503050"
+    }
+  ]
+}

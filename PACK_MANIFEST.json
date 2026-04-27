@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-lotxwg",
+    "title": "PF2e Source: Lost Omens: Tian Xia World Guide",
+    "description": "PF2e content pack for source Lost Omens: Tian Xia World Guide.",
+    "sources": [
+      "lotxwg"
+    ]
+  },
+  "counts": {
+    "resource_instances": 51,
+    "source_instances": 1
+  }
+}
